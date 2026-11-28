@@ -13,7 +13,9 @@ from src.Array import (
     sqrtx,
     search_in_sorted_rotated_array,
     koko_eating_bananas,
-    contains_nearby_duplicate
+    contains_nearby_duplicate,
+    move_zeros,
+    majority_element
 )
 
 if __name__ == '__main__':
@@ -32,4 +34,6 @@ if __name__ == '__main__':
     # sqrtx.solve()
     # search_in_sorted_rotated_array.solve()
     # koko_eating_bananas.solve()
-    contains_nearby_duplicate.solve()
+    # contains_nearby_duplicate.solve()
+    # move_zeros.solve()
+    majority_element.solve()
