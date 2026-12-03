@@ -15,7 +15,9 @@ from src.Array import (
     koko_eating_bananas,
     contains_nearby_duplicate,
     move_zeros,
-    majority_element
+    majority_element,
+    longest_consecutive_sequence,
+    set_matrix_zeros
 )
 
 if __name__ == '__main__':
@@ -36,4 +38,6 @@ if __name__ == '__main__':
     # koko_eating_bananas.solve()
     # contains_nearby_duplicate.solve()
     # move_zeros.solve()
-    majority_element.solve()
+    # majority_element.solve()
+    # longest_consecutive_sequence.solve()
+    set_matrix_zeros.solve()
